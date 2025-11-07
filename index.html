@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amanda Lima - Influenciadora Digital</title>
+    <meta name="description" content="Conheça Amanda Lima, influencer especializada em conectar marcas ao público por meio de vídeos criativos, campanhas autênticas e resultados comprovados." />
+    <meta name="supabase-url" id="supabase-url" content="" />
+    <meta name="supabase-key" id="supabase-key" content="" />
+    <link rel="stylesheet" href="blog-styles.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-brand">
+          <h1>Amanda Lima</h1>
+        </div>
+        <div class="nav-menu" id="nav-menu">
+          <a href="#inicio" class="nav-link active">Início</a>
+          <a href="#galeria" class="nav-link">Meu Feed</a>
+          <a href="#portfolio" class="nav-link">Portfólio</a>
+          <a href="#sobre" class="nav-link">Sobre</a>
+          <a href="#formacao" class="nav-link">Formação</a>
+          <a href="#contato" class="nav-link">Contato</a>
+        </div>
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Amanda Lima</h1>
+          <h2 class="hero-subtitle">Influenciadora Digital & Criadora de Conteúdo</h2>
+          <p class="hero-description">
+            Conectando marcas ao público através de conteúdo autêntico,
+            estratégico e com resultados comprovados.
+          </p>
+          <div class="hero-buttons">
+            <a href="#portfolio" class="btn btn-primary">Ver Portfólio</a>
+            <a href="https://wa.me/5511912345678" class="btn btn-outline" target="_blank">
+              <i class="fab fa-whatsapp"></i> Fale Comigo
+            </a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="src/img.jpeg" alt="Foto da Amanda Lima" class="profile-image">
+          <div class="image-caption">Foto da Amanda Lima</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Feed Gallery Section -->
+    <section id="galeria" class="social-gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Meu Feed</h2>
+          <p class="section-subtitle">Acompanhe meu dia a dia nas redes sociais</p>
+        </div>
+
+        <!-- Loading State -->
+        <div id="gallery-loading" class="gallery-loading" style="display: none;">
+          <div class="spinner"></div>
+          <p>Carregando vídeos...</p>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div id="gallery-grid" class="gallery-grid">
+          <!-- Adicione seus vídeos aqui -->
+
+          <!-- Vídeo 1 -->
+          <div class="gallery-item" data-video="/videos/meu-feed/video1.mp4">
+            <video class="gallery-item-video" muted loop playsinline>
+              <source src="/videos/meu-feed/video1.mp4" type="video/mp4">
+            </video>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-platform video">
+                <i class="fas fa-play"></i>
+                Vídeo
+              </span>
+              <p class="gallery-item-caption">Sabe aquele momento do dia em que o cérebro simplesmente pede um agrado?
+              Então… hoje eu resolvi atender. 😌✨<br><br>
+              
+              Eu já estava naquele dilema clássico:
+              “Quero algo MUITO gostoso, mas não faço ideia do quê.”
+              E do nada… me vi abrindo uma caixa que parecia ter saído direto do paraíso. 😳💛
+              (Eu não tô exagerando, juro.)<br><br>
+
+              A surpresa?
+              Era exatamente o tipo de doce que eu queria — sem eu nem saber qual doce eu queria. 😂
+              Com direito a sabor novo, textura absurda e aquela sensação de “meu Deus, isso existe??”.<br><br>
+
+              E o melhor:
+              📦 Chega na porta de casa.
+              🎂 Tem bolo gelado TODOS os dias.
+              🍰 Sabores que parecem de confeitaria fina.
+              🥳 Encomendas completas pra festas.
+              🍢 Finger foods lindos pra coquetéis elegantes.
+              🍕 Mini pizzas pra quem ama algo salgado e prático.
+              🥪 Sanduíches super caprichados pra aquele lanche rápido e gostoso. <br><br>
+            </p>
+              <div class="gallery-item-stats">
+                <span class="stat">
+                  <i class="fas fa-heart"></i>
+                  3.2K
+                </span>
+                <span class="stat">
+                  <i class="fas fa-comment"></i>
+                  145
+                </span>
+                <span class="stat">
+                  <i class="fas fa-eye"></i>
+                  12.5K
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vídeo 2 -->
+          <div class="gallery-item" data-video="/videos/meu-feed/video2.mp4">
+            <video class="gallery-item-video" muted loop playsinline>
+              <source src="/videos/meu-feed/video2.mp4" type="video/mp4">
+            </video>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-platform video">
+                <i class="fas fa-play"></i>
+                Vídeo
+              </span>
+              <p class="gallery-item-caption">
+              📚 Já imaginou estudar em um lugar onde o aprendizado realmente faz diferença?
+              Na AlfaBits Centro de Ensino, os cursos são voltados pra quem quer se desenvolver de verdade — com aulas práticas, professores atenciosos e estrutura moderna.
+
+              💡 Seja pra conquistar uma vaga de emprego, melhorar o desempenho nos estudos ou aprender algo novo, aqui você encontra o curso certo!
+
+              ➡️ Pacote Office, Informática, Designer Gráfico e muito mais!
+              🎓 Aprenda no seu ritmo e sinta a diferença de estudar com quem entende de ensino!</p>
+              <div class="gallery-item-stats">
+                <span class="stat">
+                  <i class="fas fa-heart"></i>
+                  2.9K
+                </span>
+                <span class="stat">
+                  <i class="fas fa-comment"></i>
+                  98
+                </span>
+                <span class="stat">
+                  <i class="fas fa-eye"></i>
+                  10.2K
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vídeo 3 -->
+          <div class="gallery-item" data-video="/videos/meu-feed/video3.mp4">
+            <video class="gallery-item-video" muted loop playsinline>
+              <source src="/videos/meu-feed/video3.mp4" type="video/mp4">
+            </video>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-platform video">
+                <i class="fas fa-play"></i>
+                Vídeo
+              </span>
+              <p class="gallery-item-caption">Chegou a hora de atualizar o look! 🚨
+
+              A @calcadosveloso tem os tênis mais confortáveis e estilosos que você vai ver por aí! 👟✨
+              E o melhor de tudo? Eles entregam em todo o Brasil! Então, não importa onde você esteja, o par perfeito tá te esperando. 😎
+
+              Não deixe para depois: garanta o seu agora e conquiste o conforto que seus pés merecem! 🏃‍♀️💥</p>
+              <div class="gallery-item-stats">
+                <span class="stat">
+                  <i class="fas fa-heart"></i>
+                  4.1K
+                </span>
+                <span class="stat">
+                  <i class="fas fa-comment"></i>
+                  201
+                </span>
+                <span class="stat">
+                  <i class="fas fa-eye"></i>
+                  15.8K
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vídeo 4 -->
+          <div class="gallery-item" data-video="/videos/meu-feed/video4.mp4">
+            <video class="gallery-item-video" muted loop playsinline>
+              <source src="/videos/meu-feed/video4.mp4" type="video/mp4">
+            </video>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-platform video">
+                <i class="fas fa-play"></i>
+                Vídeo
+              </span>
+              <p class="gallery-item-caption">O sabor que vai dominar sua fome chegou! 🤤🔥
+
+              Na @combohousenarandiba cada mordida é inesquecível: hambúrguer artesanal gigante, dogão explosivo, batata frita crocante no padrão McDonald’s e a batata recheada que só aparece na quinta e sexta – uma tentação que não dá pra perder! 🥔🍔🍟🌭
+              
+              📲 Delivery exclusivo – peça agora no (18) 99638-3960
+              👉 Chega quentinho, crocante e irresistível na sua casa.
+              ⚡ Quem prova uma vez, não pede em outro lugar!</p>
+              <div class="gallery-item-stats">
+                <span class="stat">
+                  <i class="fas fa-heart"></i>
+                  3.7K
+                </span>
+                <span class="stat">
+                  <i class="fas fa-comment"></i>
+                  156
+                </span>
+                <span class="stat">
+                  <i class="fas fa-eye"></i>
+                  11.9K
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vídeo 5 -->
+          <div class="gallery-item" data-video="/videos/meu-feed/video5.mp4">
+            <video class="gallery-item-video" muted loop playsinline>
+              <source src="/videos/meu-feed/video5.mp4" type="video/mp4">
+            </video>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-platform video">
+                <i class="fas fa-play"></i>
+                Vídeo
+              </span>
+              <p class="gallery-item-caption">🎉 Aniversário é sinônimo de celebração, e nada melhor do que comemorar em um lugar que é puro sabor e alegria: o Espetinho do Zulu! Aqui você encontra um ambiente descontraído, espetinhos irresistíveis e a liberdade de trazer o seu bolo para deixar a festa ainda mais completa. 🍢🍰
+
+              Reúna a família, chame os amigos e venha viver momentos inesquecíveis com a gente. Afinal, comemorar a vida em grande estilo pede um espaço acolhedor, comida de qualidade e aquela energia boa que só o Zulu tem! 💛
+
+              📍 Estamos te esperando na Rua Dirce Dias Jorge, 145 – Pirapozinho.
+
+              👉 Garanta já a sua comemoração aqui e faça do seu aniversário um dia inesquecível!
+
+              #EspetinhoDoZulu #AniversárioEspecial #ComemoreAqui</p>
+              <div class="gallery-item-stats">
+                <span class="stat">
+                  <i class="fas fa-heart"></i>
+                  2.8K
+                </span>
+                <span class="stat">
+                  <i class="fas fa-comment"></i>
+                  87
+                </span>
+                <span class="stat">
+                  <i class="fas fa-eye"></i>
+                  9.5K
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vídeo 6 -->
+          <div class="gallery-item" data-video="/videos/meu-feed/video6.mp4">
+            <video class="gallery-item-video" muted loop playsinline>
+              <source src="/videos/meu-feed/video6.mp4" type="video/mp4">
+            </video>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-platform video">
+                <i class="fas fa-play"></i>
+                Vídeo
+              </span>
+              <p class="gallery-item-caption">✨ Beleza que encanta. Segurança que protege. Durabilidade que permanece.
+
+              Na JR Vidros e Esquadrias, cada detalhe é pensado para transformar o seu lar em um espaço único, cheio de luz, elegância e aconchego.
+              🔹 Portas e janelas que impressionam no primeiro olhar.
+              🔹 Vidros que ampliam e iluminam ambientes.
+              🔹 Esquadrias que unem sofisticação e resistência.
+              Porque não se trata apenas de construção… mas dos momentos que você vai viver atrás de cada porta e janela. 🏡💙
+
+              📍 JR Vidros e Esquadrias de Alumínio – qualidade que atravessa gerações.</p>
+              <div class="gallery-item-stats">
+                <span class="stat">
+                  <i class="fas fa-heart"></i>
+                  2.4K
+                </span>
+                <span class="stat">
+                  <i class="fas fa-comment"></i>
+                  92
+                </span>
+                <span class="stat">
+                  <i class="fas fa-eye"></i>
+                  8.7K
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Actions -->
+        <div class="gallery-actions">
+          <a href="https://www.instagram.com/amandalimacantora/" target="_blank" class="btn btn-social instagram">
+            <i class="fab fa-instagram"></i>
+            Ver mais no Instagram
+          </a>
+          <a href="https://tiktok.com/@amandalima" target="_blank" class="btn btn-social tiktok">
+            <i class="fab fa-tiktok"></i>
+            Ver mais no TikTok
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Portfólio</h2>
+          <p class="section-subtitle">Campanhas que geraram resultados impressionantes</p>
+        </div>
+
+        <!-- Impact Metrics -->
+        <div class="impact-metrics">
+          <div class="metric-card" data-target="1200000">
+            <div class="metric-icon">
+              <i class="fas fa-eye"></i>
+            </div>
+            <div class="metric-content">
+              <div class="metric-number" data-count="1200000">0</div>
+              <div class="metric-label">Visualizações Acumuladas</div>
+            </div>
+          </div>
+
+          <div class="metric-card" data-target="250000">
+            <div class="metric-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="metric-content">
+              <div class="metric-number" data-count="250000">0</div>
+              <div class="metric-label">Seguidores Totais</div>
+            </div>
+          </div>
+
+          <div class="metric-card" data-target="50">
+            <div class="metric-icon">
+              <i class="fas fa-bullhorn"></i>
+            </div>
+            <div class="metric-content">
+              <div class="metric-number" data-count="50">0</div>
+              <div class="metric-label">Campanhas Realizadas</div>
+            </div>
+          </div>
+
+          <div class="metric-card" data-target="80">
+            <div class="metric-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <div class="metric-content">
+              <div class="metric-number" data-count="80">0</div>
+              <div class="metric-label">Marcas Parceiras</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="todas">Todas as Marcas</button>
+          <button class="filter-btn" data-filter="beleza">Beleza & Cosméticos</button>
+          <button class="filter-btn" data-filter="moda">Moda & Lifestyle</button>
+          <button class="filter-btn" data-filter="alimentos">Alimentos</button>
+          <button class="filter-btn" data-filter="supermercados">Supermercados</button>
+        </div>
+
+        <!-- Mobile Filter Dropdown -->
+        <div class="filter-dropdown">
+          <select id="portfolio-filter-select">
+            <option value="todas">Todas as Marcas</option>
+            <option value="beleza">Beleza & Cosméticos</option>
+            <option value="moda">Moda & Lifestyle</option>
+            <option value="alimentos">Alimentos</option>
+            <option value="supermercados">Supermercados</option>
+          </select>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Campanha 1: Doces Lu -->
+          <div class="portfolio-card" data-company="doces-lu" data-category="alimentos">
+            <div class="card-image">
+              <img src="public/images/doce-lu/logo.jpg" alt="Doces Lu" class="brand-image"/>
+            </div>
+            <div class="card-content">
+              <h3 class="brand-name">Doces Lu</h3>
+              <span class="brand-category">Doces e Confeitaria</span>
+              <div class="campaign-results">
+                <div class="result">
+                  <span class="result-value">+150K</span>
+                  <span class="result-name">Views</span>
+                </div>
+                <div class="result">
+                  <span class="result-value">+25%</span>
+                  <span class="result-name">Vendas</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a href="#" class="action-link campaign-link" data-campaign="doces-lu">Ver Completo</a>
+                <a href="https://instagram.com/doceslu" target="_blank" class="action-link">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Dados da campanha (ocultos) -->
+            <div class="campaign-data" style="display: none;">
+              <div class="campaign-title">Campanha Doces Lu</div>
+              <div class="campaign-subtitle">Doces artesanais e bolos gelados</div>
+
+              <!-- Vídeo da Campanha: Adicione a rota aqui -->
+              <div class="campaign-video-container">
+                <video controls autoplay loop playsinline class="campaign-video-player">
+                  <source src="/videos/doce-lu/campanha-principal.mp4" type="video/mp4">
+                </video>
+              </div>
+
+              <!-- Carrossel de Imagens: Adicione as rotas aqui -->
+              <div class="campaign-carousel-container">
+                <img src="public/images/doce-lu/foto1.png" alt="Foto 1">
+                <img src="public/images/doce-lu/foto2.png" alt="Foto 2">
+                <img src="public/images/doce-lu/foto3.png" alt="Foto 3">
+              </div>
+
+              <div class="campaign-description">
+                <h3>Objetivos da Campanha</h3>
+                <p>A Doces Lu buscava aumentar o conhecimento da marca e destacar seus produtos artesanais: bolos gelados, finger foods e mini pizzas. O desafio era mostrar a qualidade e variedade dos produtos de forma apetitosa e autêntica.</p>
+
+                <h3>Estratégia Desenvolvida</h3>
+                <p>Criamos uma campanha focada em "Doce de Todo Dia". Desenvolvi vídeos mostrando os produtos de forma natural, destacando a facilidade de encomendar e a qualidade artesanal. Mostrei bolos gelados, finger foods elegantes e mini pizzas perfeitas para qualquer ocasião.</p>
+
+                <h3>Resultados Alcançados</h3>
+                <p>A campanha superou as expectativas com +150.000 visualizações, taxa de engajamento de 7.5% e aumento de 25% nas vendas durante o período. O vídeo principal viralizou nas redes sociais da região.</p>
+              </div>
+              <div class="campaign-stats">
+                150K+|Visualizações,7.5%|Engajamento,25%|Aumento Vendas,1.8K|Comentários
+              </div>
+            </div>
+          </div>
+
+          <!-- Campanha 2: AlfaBits Centro de Ensino -->
+          <div class="portfolio-card" data-company="alfabits" data-category="outros">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/4144923/pexels-photo-4144923.jpeg?auto=compress&cs=tinysrgb&w=800" alt="AlfaBits" class="brand-image"/>
+            </div>
+            <div class="card-content">
+              <h3 class="brand-name">AlfaBits Centro de Ensino</h3>
+              <span class="brand-category">Educação</span>
+              <div class="campaign-results">
+                <div class="result">
+                  <span class="result-value">+80K</span>
+                  <span class="result-name">Alcance</span>
+                </div>
+                <div class="result">
+                  <span class="result-value">+35%</span>
+                  <span class="result-name">Matrículas</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a href="#" class="action-link campaign-link" data-campaign="alfabits">Ver Completo</a>
+                <a href="https://alfabits.com.br" target="_blank" class="action-link">
+                  <i class="fas fa-globe"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Dados da campanha (ocultos) -->
+            <div class="campaign-data" style="display: none;">
+              <div class="campaign-title">Campanha AlfaBits</div>
+              <div class="campaign-subtitle">Centro de ensino profissionalizante</div>
+
+              <!-- Vídeo da Campanha: Adicione a rota aqui -->
+              <div class="campaign-video-container">
+                <video controls autoplay loop playsinline class="campaign-video-player">
+                  <source src="/videos/alfabits/campanha.mp4" type="video/mp4">
+                </video>
+              </div>
+
+              <!-- Carrossel de Imagens: Adicione as rotas aqui -->
+              <div class="campaign-carousel-container">
+                <img src="https://images.pexels.com/photos/4144923/pexels-photo-4144923.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 1">
+                <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 2">
+              </div>
+
+              <div class="campaign-description">
+                <h3>Objetivos da Campanha</h3>
+                <p>O AlfaBits Centro de Ensino queria aumentar o número de matrículas e destacar seus cursos práticos de informática, design gráfico e pacote office. O foco era mostrar como os cursos podem fazer diferença na vida profissional dos alunos.</p>
+
+                <h3>Estratégia Desenvolvida</h3>
+                <p>Criamos a campanha "Aprenda e Transforme". Produzi vídeos mostrando a estrutura moderna da escola, professores atenciosos e alunos satisfeitos. Destaquei os cursos mais procurados e os benefícios de estudar na AlfaBits.</p>
+
+                <h3>Resultados Alcançados</h3>
+                <p>A campanha alcançou +80.000 pessoas, gerou aumento de 35% nas matrículas e fortaleceu a presença digital da escola. Os vídeos foram compartilhados por alunos e pais.</p>
+              </div>
+              <div class="campaign-stats">
+                80K+|Alcance,35%|Aumento Matrículas,500+|Novos Alunos,2.1K|Engajamento
+              </div>
+            </div>
+          </div>
+
+          <!-- Campanha 3: Calçados Veloso -->
+          <div class="portfolio-card" data-company="calcados-veloso" data-category="moda">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Calçados Veloso" class="brand-image"/>
+            </div>
+            <div class="card-content">
+              <h3 class="brand-name">Calçados Veloso</h3>
+              <span class="brand-category">Moda & Calçados</span>
+              <div class="campaign-results">
+                <div class="result">
+                  <span class="result-value">+120K</span>
+                  <span class="result-name">Views</span>
+                </div>
+                <div class="result">
+                  <span class="result-value">+45%</span>
+                  <span class="result-name">Vendas Online</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a href="#" class="action-link campaign-link" data-campaign="calcados-veloso">Ver Completo</a>
+                <a href="https://instagram.com/calcadosveloso" target="_blank" class="action-link">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Dados da campanha (ocultos) -->
+            <div class="campaign-data" style="display: none;">
+              <div class="campaign-title">Campanha Calçados Veloso</div>
+              <div class="campaign-subtitle">Tênis confortáveis e estilosos</div>
+
+              <!-- Vídeo da Campanha: Adicione a rota aqui -->
+              <div class="campaign-video-container">
+                <video controls autoplay loop playsinline class="campaign-video-player">
+                  <source src="/videos/calcados-veloso/campanha.mp4" type="video/mp4">
+                </video>
+              </div>
+
+              <!-- Carrossel de Imagens: Adicione as rotas aqui -->
+              <div class="campaign-carousel-container">
+                <img src="https://images.pexels.com/photos/1598508/pexels-photo-1598508.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 1">
+                <img src="https://images.pexels.com/photos/1478442/pexels-photo-1478442.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 2">
+              </div>
+
+              <div class="campaign-description">
+                <h3>Objetivos da Campanha</h3>
+                <p>A Calçados Veloso queria expandir suas vendas online e destacar seus tênis confortáveis e estilosos. O desafio era mostrar que conforto e estilo podem andar juntos, além de destacar a entrega para todo o Brasil.</p>
+
+                <h3>Estratégia Desenvolvida</h3>
+                <p>Desenvolvemos a campanha "Conforto que Combina com Você". Criei vídeos mostrando diferentes modelos de tênis em situações do dia a dia, destacando o conforto e versatilidade. Enfatizei a entrega nacional e facilidade de compra.</p>
+
+                <h3>Resultados Alcançados</h3>
+                <p>A campanha alcançou +120.000 visualizações, aumentou as vendas online em 45% e expandiu a base de clientes para outros estados. Os vídeos geraram muitos comentários positivos sobre o conforto dos produtos.</p>
+              </div>
+              <div class="campaign-stats">
+                120K+|Visualizações,45%|Vendas Online,38%|Novos Clientes,2.5K|Comentários
+              </div>
+            </div>
+          </div>
+
+          <!-- Campanha 4: Combo House Narandiba -->
+          <div class="portfolio-card" data-company="combo-house" data-category="alimentos">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Combo House" class="brand-image"/>
+            </div>
+            <div class="card-content">
+              <h3 class="brand-name">Combo House Narandiba</h3>
+              <span class="brand-category">Alimentos & Delivery</span>
+              <div class="campaign-results">
+                <div class="result">
+                  <span class="result-value">+200K</span>
+                  <span class="result-name">Views</span>
+                </div>
+                <div class="result">
+                  <span class="result-value">+60%</span>
+                  <span class="result-name">Pedidos</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a href="#" class="action-link campaign-link" data-campaign="combo-house">Ver Completo</a>
+                <a href="https://wa.me/5518996383960" target="_blank" class="action-link">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Dados da campanha (ocultos) -->
+            <div class="campaign-data" style="display: none;">
+              <div class="campaign-title">Campanha Combo House</div>
+              <div class="campaign-subtitle">Hambúrgueres artesanais e delivery</div>
+
+              <!-- Vídeo da Campanha: Adicione a rota aqui -->
+              <div class="campaign-video-container">
+                <video controls autoplay loop playsinline class="campaign-video-player">
+                  <source src="/videos/combo-house/campanha.mp4" type="video/mp4">
+                </video>
+              </div>
+
+              <!-- Carrossel de Imagens: Adicione as rotas aqui -->
+              <div class="campaign-carousel-container">
+                <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 1">
+                <img src="https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 2">
+              </div>
+
+              <div class="campaign-description">
+                <h3>Objetivos da Campanha</h3>
+                <p>A Combo House Narandiba queria aumentar seus pedidos via delivery e destacar seus hambúrgueres artesanais gigantes, dogão explosivo e batatas especiais. O foco era mostrar a qualidade e sabor irresistível dos produtos.</p>
+
+                <h3>Estratégia Desenvolvida</h3>
+                <p>Criamos a campanha "Sabor que Domina sua Fome". Produzi vídeos apetitosos mostrando os produtos, destacando o tamanho generoso, qualidade dos ingredientes e a famosa batata recheada das quintas e sextas. Incluí o número do WhatsApp para pedidos.</p>
+
+                <h3>Resultados Alcançados</h3>
+                <p>A campanha viralizou com +200.000 visualizações, aumentou os pedidos em 60% e consolidou a Combo House como referência em hambúrgueres artesanais na região. O vídeo principal teve milhares de compartilhamentos.</p>
+              </div>
+              <div class="campaign-stats">
+                200K+|Visualizações,60%|Aumento Pedidos,50%|Novos Clientes,3.8K|Comentários
+              </div>
+            </div>
+          </div>
+
+          <!-- Campanha 5: Espetinho do Zulu -->
+          <div class="portfolio-card" data-company="espetinho-zulu" data-category="alimentos">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/5410400/pexels-photo-5410400.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Espetinho do Zulu" class="brand-image"/>
+            </div>
+            <div class="card-content">
+              <h3 class="brand-name">Espetinho do Zulu</h3>
+              <span class="brand-category">Alimentos & Festas</span>
+              <div class="campaign-results">
+                <div class="result">
+                  <span class="result-value">+95K</span>
+                  <span class="result-name">Alcance</span>
+                </div>
+                <div class="result">
+                  <span class="result-value">+40%</span>
+                  <span class="result-name">Reservas</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a href="#" class="action-link campaign-link" data-campaign="espetinho-zulu">Ver Completo</a>
+                <a href="https://instagram.com/espetinhodozulu" target="_blank" class="action-link">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Dados da campanha (ocultos) -->
+            <div class="campaign-data" style="display: none;">
+              <div class="campaign-title">Campanha Espetinho do Zulu</div>
+              <div class="campaign-subtitle">Espetinhos e festas de aniversário</div>
+
+              <!-- Vídeo da Campanha: Adicione a rota aqui -->
+              <div class="campaign-video-container">
+                <video controls autoplay loop playsinline class="campaign-video-player">
+                  <source src="/videos/espetinho-zulu/campanha.mp4" type="video/mp4">
+                </video>
+              </div>
+
+              <!-- Carrossel de Imagens: Adicione as rotas aqui -->
+              <div class="campaign-carousel-container">
+                <img src="https://images.pexels.com/photos/5410400/pexels-photo-5410400.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 1">
+                <img src="https://images.pexels.com/photos/776538/pexels-photo-776538.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 2">
+              </div>
+
+              <div class="campaign-description">
+                <h3>Objetivos da Campanha</h3>
+                <p>O Espetinho do Zulu queria destacar seu espaço para festas de aniversário e seus espetinhos irresistíveis. O foco era mostrar o ambiente descontraído, a comida de qualidade e a possibilidade de trazer o próprio bolo.</p>
+
+                <h3>Estratégia Desenvolvida</h3>
+                <p>Desenvolvemos a campanha "Celebre no Zulu". Criei vídeos mostrando o ambiente acolhedor, famílias celebrando, e os deliciosos espetinhos. Destaquei a localização em Pirapozinho e a facilidade de reservar o espaço para festas.</p>
+
+                <h3>Resultados Alcançados</h3>
+                <p>A campanha alcançou +95.000 pessoas, aumentou as reservas de festas em 40% e fortaleceu a imagem do Zulu como o lugar ideal para celebrações. Muitas famílias compartilharam fotos de suas festas no local.</p>
+              </div>
+              <div class="campaign-stats">
+                95K+|Alcance,40%|Aumento Reservas,28|Festas Realizadas,1.9K|Engajamento
+              </div>
+            </div>
+          </div>
+
+          <!-- Campanha 6: JR Vidros e Esquadrias -->
+          <div class="portfolio-card" data-company="jr-vidros" data-category="outros">
+            <div class="card-image">
+              <img src="https://images.pexels.com/photos/534151/pexels-photo-534151.jpeg?auto=compress&cs=tinysrgb&w=800" alt="JR Vidros" class="brand-image"/>
+            </div>
+            <div class="card-content">
+              <h3 class="brand-name">JR Vidros e Esquadrias</h3>
+              <span class="brand-category">Construção</span>
+              <div class="campaign-results">
+                <div class="result">
+                  <span class="result-value">+110K</span>
+                  <span class="result-name">Views</span>
+                </div>
+                <div class="result">
+                  <span class="result-value">+50%</span>
+                  <span class="result-name">Orçamentos</span>
+                </div>
+              </div>
+              <div class="card-actions">
+                <a href="#" class="action-link campaign-link" data-campaign="jr-vidros">Ver Completo</a>
+                <a href="https://jrvidros.com.br" target="_blank" class="action-link">
+                  <i class="fas fa-globe"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- Dados da campanha (ocultos) -->
+            <div class="campaign-data" style="display: none;">
+              <div class="campaign-title">Campanha JR Vidros</div>
+              <div class="campaign-subtitle">Vidros e esquadrias de alumínio</div>
+
+              <!-- Vídeo da Campanha: Adicione a rota aqui -->
+              <div class="campaign-video-container">
+                <video controls autoplay loop playsinline class="campaign-video-player">
+                  <source src="/videos/jr-vidros/campanha.mp4" type="video/mp4">
+                </video>
+              </div>
+
+              <!-- Carrossel de Imagens: Adicione as rotas aqui -->
+              <div class="campaign-carousel-container">
+                <img src="https://images.pexels.com/photos/534151/pexels-photo-534151.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 1">
+                <img src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Foto 2">
+              </div>
+
+              <div class="campaign-description">
+                <h3>Objetivos da Campanha</h3>
+                <p>A JR Vidros e Esquadrias queria aumentar sua carteira de clientes e destacar a qualidade e beleza de seus produtos: portas, janelas e vidros. O desafio era comunicar sofisticação, segurança e durabilidade.</p>
+
+                <h3>Estratégia Desenvolvida</h3>
+                <p>Criamos a campanha "Beleza que Protege". Produzi vídeos mostrando instalações elegantes, ambientes iluminados e o acabamento impecável dos produtos. Destaquei a união entre estética e funcionalidade.</p>
+
+                <h3>Resultados Alcançados</h3>
+                <p>A campanha alcançou +110.000 visualizações, aumentou os pedidos de orçamento em 50% e expandiu a atuação da empresa para novas cidades. Os vídeos foram elogiados pela qualidade visual.</p>
+              </div>
+              <div class="campaign-stats">
+                110K+|Visualizações,50%|Pedidos Orçamento,65+|Novos Projetos,2.2K|Engajamento
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+      <div class="about-hero">
+        <div id="about-background" class="about-background">
+          <img id="about-bg-image" src="public/images/sobre.jpg" alt="Background" class="about-bg-img">
+          <div class="about-bg-overlay"></div>
+          <canvas id="face-detection-canvas" class="face-detection-canvas"></canvas>
+        </div>
+
+        <div class="about-hero-content">
+          <div class="container">
+            <div class="about-hero-text">
+              <h2 class="about-hero-title">Sobre Amanda</h2>
+              <p class="about-hero-subtitle">Conheça minha trajetória e estilo de trabalho</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="about-main">
+          <div class="about-grid">
+            <div class="about-card about-card-primary">
+              <div class="about-card-icon" id="about-profile-icon">
+                <img src="src/img.jpeg">
+              </div>
+              <h3 class="about-card-title">Quem Sou</h3>
+              <p class="about-card-text" id="about-main-text">
+                Sou Amanda Lima, influenciadora digital e criadora de conteúdo especializada em conectar marcas aos seus públicos de forma autêntica e estratégica. Com anos de experiência no mercado digital, desenvolvo campanhas que geram resultados reais e engajamento genuíno.
+              </p>
+            </div>
+
+            <div class="about-card about-card-secondary">
+              <div class="about-card-icon">
+                <i class="fas fa-video"></i>
+              </div>
+              <h3 class="about-card-title">Meu Trabalho</h3>
+              <p class="about-card-text" id="about-work-text">
+                Meu trabalho vai além de simples posts. Produzo vídeos publicitários personalizados para cada marca, criando narrativas envolventes que convertem visualizações em vendas. Atuo com diversos setores como beleza, alimentos, supermercados, moda e muito mais.
+              </p>
+            </div>
+          </div>
+
+          <div class="work-style-modern">
+            <h3 class="work-style-title">Meu Estilo de Trabalho</h3>
+            <div class="style-grid-modern">
+              <div class="style-item-modern">
+                <div class="style-icon-box">
+                  <i class="fas fa-heart"></i>
+                </div>
+                <h4>Autenticidade</h4>
+                <p>Conteúdo genuíno que ressoa com o público e gera conexão real</p>
+              </div>
+              <div class="style-item-modern">
+                <div class="style-icon-box">
+                  <i class="fas fa-chess"></i>
+                </div>
+                <h4>Estratégia</h4>
+                <p>Planejamento cuidadoso com análise de dados para máximo impacto</p>
+              </div>
+              <div class="style-item-modern">
+                <div class="style-icon-box">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <h4>Resultados</h4>
+                <p>Foco em métricas, ROI e conversões reais para seu negócio</p>
+              </div>
+              <div class="style-item-modern">
+                <div class="style-icon-box creativity-icon">
+                  <i class="fas fa-lightbulb"></i>
+                </div>
+                <h4>Criatividade</h4>
+                <p>Conteúdo inovador que destaca sua marca em meio à concorrência</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="formacao" class="education">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Formação</h2>
+          <p class="section-subtitle">Cursos, especializações e certificações</p>
+        </div>
+        <div class="education-grid">
+          <div class="education-card">
+            <div class="education-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="education-content">
+              <h3>Marketing Digital</h3>
+              <p class="education-institution">FGV - Fundação Getulio Vargas</p>
+              <p class="education-description">
+                Especialização completa em estratégias digitais, análise de dados e ROI.
+              </p>
+            </div>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">
+              <i class="fas fa-video"></i>
+            </div>
+            <div class="education-content">
+              <h3>Workshop de Vídeo e Roteiro</h3>
+              <p class="education-institution">Instituto de Cinema SP</p>
+              <p class="education-description">
+                Produção audiovisual, storytelling e técnicas de roteiro para redes sociais.
+              </p>
+            </div>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">
+              <i class="fas fa-chart-bar"></i>
+            </div>
+            <div class="education-content">
+              <h3>Google Analytics & Ads</h3>
+              <p class="education-institution">Google Academy</p>
+              <p class="education-description">
+                Certificação em análise de dados e campanhas publicitárias online.
+              </p>
+            </div>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="education-content">
+              <h3>Gestão de Redes Sociais</h3>
+              <p class="education-institution">Escola de Comunicação ESPM</p>
+              <p class="education-description">
+                Estratégias de conteúdo, engajamento e crescimento orgânico.
+              </p>
+            </div>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">
+              <i class="fas fa-bullhorn"></i>
+            </div>
+            <div class="education-content">
+              <h3>Influencer Marketing</h3>
+              <p class="education-institution">Social Media Academy</p>
+              <p class="education-description">
+                Técnicas avançadas de parceria com marcas e monetização de conteúdo.
+              </p>
+            </div>
+          </div>
+
+          <div class="education-card">
+            <div class="education-icon">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <div class="education-content">
+              <h3>Design Gráfico & Branding</h3>
+              <p class="education-institution">Adobe Certified Expert</p>
+              <p class="education-description">
+                Criação de identidade visual e design para campanhas digitais.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="gallery-modal">
+      <div class="gallery-modal-overlay"></div>
+      <div class="gallery-modal-content">
+        <button class="gallery-modal-close">&times;</button>
+        <div class="gallery-modal-body">
+          <div class="gallery-modal-image" id="modal-video-container">
+            <video id="modal-post-video" controls playsinline style="width: 100%; height: 100%; object-fit: contain;">
+              <source src="" type="video/mp4">
+            </video>
+          </div>
+          <div class="gallery-modal-info">
+            <div class="modal-post-header">
+              <div class="modal-platform-badge">
+                <i class="fas fa-play"></i>
+                <span id="modal-platform-name">Vídeo</span>
+              </div>
+              <div class="modal-post-date" id="modal-post-date">Recente</div>
+            </div>
+            <div class="modal-post-caption" id="modal-post-caption"></div>
+            <div class="modal-post-stats">
+              <div class="stat">
+                <i class="fas fa-heart"></i>
+                <span id="modal-likes">0</span>
+              </div>
+              <div class="stat">
+                <i class="fas fa-comment"></i>
+                <span id="modal-comments">0</span>
+              </div>
+              <div class="stat" id="modal-views-container">
+                <i class="fas fa-eye"></i>
+                <span id="modal-views">0</span>
+              </div>
+            </div>
+            <a href="https://www.instagram.com/amandalimacantora/" target="_blank" id="modal-instagram-link" class="btn-view-instagram">
+              <i class="fab fa-instagram"></i>
+              Ver no Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Vamos Trabalhar Juntos?</h2>
+          <p class="section-subtitle">Entre em contato para discutir sua próxima campanha</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fab fa-whatsapp"></i>
+              <div>
+                <h4>WhatsApp</h4>
+                <p>Resposta rápida e direta</p>
+                <a href="https://wa.me/5511912345678" class="contact-link" target="_blank">
+                  +55 11 91234-5678
+                </a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>E-mail</h4>
+                <p>Para propostas detalhadas</p>
+                <a href="mailto:amanda@amandalima.com" class="contact-link">
+                  amanda@amandalima.com
+                </a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Horário</h4>
+                <p>Segunda a Sexta</p>
+                <span class="contact-link">09:00 - 18:00</span>
+              </div>
+            </div>
+          </div>
+          
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Nome completo</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="company">Empresa (opcional)</label>
+              <input type="text" id="company" name="company">
+            </div>
+            <div class="form-group">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Enviar Mensagem
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>Amanda Lima</h3>
+            <p>Influenciadora Digital & Criadora de Conteúdo</p>
+          </div>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/amandalimacantora/" target="_blank" class="social-link">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://tiktok.com/@amandalima" target="_blank" class="social-link">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://youtube.com/amandalima" target="_blank" class="social-link">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="https://wa.me/5511912345678" target="_blank" class="social-link">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Amanda Lima. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5511912345678" class="whatsapp-float" target="_blank">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolio-modal" class="modal">
+      <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div id="modal-body">
+          <!-- Content will be dynamically loaded -->
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="blog-script.js"></script>
+  </body>
+</html>
